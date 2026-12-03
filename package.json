@@ -1,0 +1,7 @@
+{
+  "name": "pragati-bearing",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "start": "node serve.cjs", "build:scene": "esbuild src/assembly.js --bundle --loader:.webp=dataurl --minify --outfile=vendor/assembly.js" },
+  "devDependencies": { "three": "0.170.0", "esbuild": "0.25.12" }
+}
